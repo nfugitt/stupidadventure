@@ -2677,9 +2677,29 @@
     "caffeine": 150
   },
   {
+    "id": "15ccf44a-b4e7-47bc-88b3-4be4052d643d",
+    "slug": "c4-popsicle-grape",
+    "rank": 206,
+    "name": "C4 Popsicle Grape",
+    "brand": "C4",
+    "date": "04/01/2024",
+    "redo": false,
+    "notes": [],
+    "msl": "This got that real grape soda feel.  It’s not as intensely flavorful as the Starburst Cherry - but also nothing has been yet.  But I love me some grape.  It legit just tastes like what you think a Grape Soda would taste like.  It’s good stuff.",
+    "nf": "Good, not great. Definitely tasted like a melted grape popsicle, but almost feels like flat grape soda. Missing the sour-ish punch the better ones have.",
+    "caffeine": 200,
+    "rereviews": [
+      {
+        "date": "2026-12-09",
+        "msl": "Alright.  So this was one of the first drinks we ever did.  Back when we hadn’t truly known how long we were going to do this.  Over time it’s kind of slipped into our “D-Tier” of drinks, but the both of us are a little confused by how it could still be so low.  It’s been so long and our review was so not-in-depth that we feel like it needs some type of Redo.  Perhaps we were too harsh on it.  I feel like, given we had “Grape Frost” not much longer after, it just became known to us as the “worse grape” flavor.  IDK.  For all I know, this does belong where we have it.  But after 2 ½ years, it deserves another shot.  Let’s give it a go.  Clear drink, smells not very strong in the can, but stronger in the glass.  Like a grape popsicle!  Here we go. <br><br>Right off the bat, it’s not bad!  It’s not ultra strong.  It’s a light grape flavor.  But I think it’s kinda OK?  There’s nothing about this that has me screaming it’s a bad drink.  But we’ve had some GREAT Grape flavors.  And this one isn’t that.  I need something with more oomph and more punch.  <br><br>I’m not too sure if I liken this to Grape Soda like I did when I first was drinking it.  It tastes like a melted popsicle sorta…but not sugary.  But this can doesn’t have sugar, so hey.  It’s FINE.  As I let the taste in my mouth linger to type, there’s an aftertaste that is a bit medicinal.  I don’t like that very much.  And it’s actually kinda changing my opinion on this whole thing the more I drink.  Unpleasant! <br><br>So, I’m not gonna finish this one.  Though I do think I’m able to.  I did just take some medicine though where I feel it might not be the wisest to DOWN this whole thing.  So if you look to see if I finish these things to tell if they’re good, well: I would be able to finish this one.  But I’m gonna say this is thumbs in the middle.  Better than where we initially had it.  But I don’t know if it’s even gonna be on the upper echelon of C.  <br><br>Screw this aftertaste though.  I’m getting some water.",
+        "nf": "When you do this kind of thing, sometimes you’re just gonna run into some legacy issues. One major one on our minds is that some of the earliest drinks may be a bit misplaced. We retried the top-tier ones pretty quickly and confirmed their placement - C4 does still keep them in heavy rotation after all - but one that always garnered the biggest “ah come on now, it wasn’t THAT bad, was it?” reaction was this here C4 Popsicle Grape. We’d always wanted to give the flavor a mulligan, although neither of us expect it to rocket its way up to B-tier, much less S-tier. I grabbed it at a gas station on a whim when I saw it, paid probably way too much, and here we are. Wiser, grayer, and with much more caffeine-induced brain damage, a second chance for ol’ PG. <br><br>Alright, so, short version: not great. Not a great drink. But <em>243rd out of 302</em> not great? Nah, it’s considerably better than that. It definitely has a candy grape taste, and my mind does occasionally go to “grape popsicle,” but it’s mostly hovering around “cough syrup.” It comes off as syrupy, with a little tartness that goes in the wrong direction for me. But there’s enough positive…ah, let’s rephrase that…NOT terrible here that I would take it over any drink in D. The grape flavor is authentic enough, and I could drink a glass of this no problem. But in a flavor category that is so top-heavy (eight drinks currently in the A and B tiers that feature grape in some capacity), the only advantage this bad boy has over the better options is a superior distribution network. I still do not recommend, but I “don’t recommend it” less now."
+      }
+    ]
+  },
+  {
     "id": "b143c957-2952-4e53-8ebb-ec0cd239146f",
     "slug": "ghost-energy-bubblicious-original",
-    "rank": 206,
+    "rank": 207,
     "name": "GHOST Energy Bubblicious Original",
     "brand": "GHOST",
     "date": "10/09/2026",
@@ -2692,7 +2712,7 @@
   {
     "id": "79440974-be18-4ed0-9f11-f35f19812e58",
     "slug": "red-bull-the-winter-edition-pistachio-and-berries-sugarfree",
-    "rank": 207,
+    "rank": 208,
     "name": "Red Bull The Winter Edition: Pistachio & Berries (Sugarfree)",
     "brand": "Red Bull",
     "date": "11/10/2026",
@@ -2705,7 +2725,7 @@
   {
     "id": "02cda2c8-7e29-4354-9b95-a601a12c6701",
     "slug": "rockstar-original",
-    "rank": 208,
+    "rank": 209,
     "name": "Rockstar Original",
     "brand": "Rockstar",
     "date": "07/13/2025",
@@ -2718,7 +2738,7 @@
   {
     "id": "41908939-aaf3-4a2f-8846-d17984689dbb",
     "slug": "bucked-up-big-game-cotton-candy",
-    "rank": 209,
+    "rank": 210,
     "name": "BUCKED UP Big Game Cotton Candy",
     "brand": "BUCKED UP",
     "date": "09/06/2025",
@@ -2731,7 +2751,7 @@
   {
     "id": "c6f53fec-831e-491d-8625-5c92c5e1752f",
     "slug": "bucked-up-lightly-carbonated-protein-rainbow-candy",
-    "rank": 210,
+    "rank": 211,
     "name": "BUCKED UP Lightly Carbonated Protein Rainbow Candy",
     "brand": "BUCKED UP",
     "date": "05/23/2025",
@@ -2744,7 +2764,7 @@
   {
     "id": "6e23a08c-50e3-41ff-b2df-ae99a9d2f930",
     "slug": "ghost-energy-warheads-sour-watermelon",
-    "rank": 211,
+    "rank": 212,
     "name": "GHOST Energy Warheads Sour Watermelon",
     "brand": "GHOST",
     "date": "09/24/2024",
@@ -2757,7 +2777,7 @@
   {
     "id": "a134a6b3-50fa-4a88-a058-2ad6144a4f31",
     "slug": "bang-energy-sour-ropes",
-    "rank": 212,
+    "rank": 213,
     "name": "bang Energy Sour Ropes",
     "brand": "bang",
     "date": "03/05/2025",
@@ -2770,7 +2790,7 @@
   {
     "id": "f184252b-6d5d-4195-8b2f-b4b450928920",
     "slug": "bang-energy-wylin-watermelon",
-    "rank": 213,
+    "rank": 214,
     "name": "bang Energy Wylin Watermelon",
     "brand": "bang",
     "date": "01/31/2025",
@@ -2783,7 +2803,7 @@
   {
     "id": "6f07fafc-bab6-4e29-901c-ab08befe416b",
     "slug": "goat-fuel-blueberry-lemonade",
-    "rank": 214,
+    "rank": 215,
     "name": "GOAT Fuel Blueberry Lemonade",
     "brand": "GOAT Fuel",
     "date": "05/29/2025",
@@ -2796,7 +2816,7 @@
   {
     "id": "1264049f-c763-4439-bffb-4887fe6f81ec",
     "slug": "monster-energy-juice-bad-apple",
-    "rank": 215,
+    "rank": 216,
     "name": "Monster Energy JUICE Bad Apple",
     "brand": "Monster",
     "date": "10/10/2026",
@@ -2809,7 +2829,7 @@
   {
     "id": "488865da-19c3-4f3b-bfc0-0126027b78fb",
     "slug": "mountain-dew-kickstart-black-cherry",
-    "rank": 216,
+    "rank": 217,
     "name": "Mountain Dew Kickstart Black Cherry",
     "brand": "Mountain Dew Kickstart",
     "date": "10/14/2024",
@@ -2822,7 +2842,7 @@
   {
     "id": "fbe2f4fd-b231-4017-a252-d3aae23bff03",
     "slug": "bum-energy-razzberry-rage",
-    "rank": 217,
+    "rank": 218,
     "name": "BUM Energy Razzberry Rage",
     "brand": "BUM",
     "date": "10/15/2026",
@@ -2835,7 +2855,7 @@
   {
     "id": "e4f0feaf-49a0-4bc5-8f74-fb1c7d90c821",
     "slug": "lucky-f-ck-tropical-thrill",
-    "rank": 218,
+    "rank": 219,
     "name": "Lucky F*ck Tropical Thrill",
     "brand": "Lucky F*ck",
     "date": "03/26/2025",
@@ -2848,7 +2868,7 @@
   {
     "id": "7afc0f38-e084-4abe-b1f7-fcc2c3d4c838",
     "slug": "redcon1-freedom-frost",
-    "rank": 219,
+    "rank": 220,
     "name": "REDCON1 Freedom Frost",
     "brand": "REDCON1",
     "date": "01/15/2025",
@@ -2861,7 +2881,7 @@
   {
     "id": "e201cb0b-9dac-4e0c-82d1-32a808b2b6ac",
     "slug": "bloom-sparkling-energy-juicy-orange",
-    "rank": 220,
+    "rank": 221,
     "name": "Bloom Sparkling Energy Juicy Orange",
     "brand": "Bloom",
     "date": "09/14/2025",
@@ -2874,7 +2894,7 @@
   {
     "id": "99e64173-c601-4725-b477-0a38cb2abab3",
     "slug": "zoa-energy-frosted-grape",
-    "rank": 221,
+    "rank": 222,
     "name": "ZOA Energy Frosted Grape",
     "brand": "ZOA",
     "date": "02/09/2025",
@@ -2887,7 +2907,7 @@
   {
     "id": "15ff0652-5d32-4af3-b1e0-cf84c04c28d3",
     "slug": "goat-fuel-gummy-bear",
-    "rank": 222,
+    "rank": 223,
     "name": "GOAT Fuel Gummy Bear",
     "brand": "GOAT Fuel",
     "date": "05/25/2025",
@@ -2900,7 +2920,7 @@
   {
     "id": "a654b307-7729-4779-8985-2434fccf3a0f",
     "slug": "redcon1-sour-peach-rings",
-    "rank": 223,
+    "rank": 224,
     "name": "REDCON1 Sour Peach Rings",
     "brand": "REDCON1",
     "date": "02/06/2025",
@@ -2913,7 +2933,7 @@
   {
     "id": "ce3a7246-f505-4b94-9921-e4495155f02a",
     "slug": "monster-energy",
-    "rank": 224,
+    "rank": 225,
     "name": "Monster Energy",
     "brand": "Monster",
     "date": "06/05/2025",
@@ -2926,7 +2946,7 @@
   {
     "id": "f0108614-744b-4248-93dc-7fc9670a797e",
     "slug": "lucky-f-ck-og-luck",
-    "rank": 225,
+    "rank": 226,
     "name": "Lucky F*ck OG Luck",
     "brand": "Lucky F*ck",
     "date": "05/19/2025",
@@ -2939,7 +2959,7 @@
   {
     "id": "3d573b4b-d6c5-46b8-b466-2a5346633bbd",
     "slug": "nos-gt-grape",
-    "rank": 226,
+    "rank": 227,
     "name": "NOS GT Grape",
     "brand": "NOS",
     "date": "08/29/2024",
@@ -2952,7 +2972,7 @@
   {
     "id": "9f4c8274-2b74-4b7c-a25d-94accf03d772",
     "slug": "c4-mango-foxtrot",
-    "rank": 227,
+    "rank": 228,
     "name": "C4 Mango Foxtrot",
     "brand": "C4",
     "date": "04/14/2024",
@@ -2965,7 +2985,7 @@
   {
     "id": "d1b5bf09-0e0d-4700-a144-583c2acbc820",
     "slug": "monster-energy-juice-pacific-punch",
-    "rank": 228,
+    "rank": 229,
     "name": "Monster Energy JUICE Pacific Punch",
     "brand": "Monster",
     "date": "04/30/2024",
@@ -2978,7 +2998,7 @@
   {
     "id": "88d08fb4-5531-4d92-86e3-7510f3a46372",
     "slug": "bloom-sparkling-energy-cherry-lime",
-    "rank": 229,
+    "rank": 230,
     "name": "Bloom Sparkling Energy Cherry Lime",
     "brand": "Bloom",
     "date": "11/24/2024",
@@ -2991,7 +3011,7 @@
   {
     "id": "510bf1c8-7e61-4a95-aac5-1cbec4a5c3c4",
     "slug": "bang-energy-black-cherry-vanilla",
-    "rank": 230,
+    "rank": 231,
     "name": "bang Energy Black Cherry Vanilla",
     "brand": "bang",
     "date": "07/04/2024",
@@ -3004,7 +3024,7 @@
   {
     "id": "61c9cb59-8d2f-4f12-b90b-677e0104256f",
     "slug": "ghost-energy-edc-electric-limeade",
-    "rank": 231,
+    "rank": 232,
     "name": "GHOST Energy EDC Electric Limeade",
     "brand": "GHOST",
     "date": "06/27/2024",
@@ -3017,7 +3037,7 @@
   {
     "id": "64e63d01-9468-47e2-a996-0e4a09974b71",
     "slug": "c4-starburst-lemon",
-    "rank": 232,
+    "rank": 233,
     "name": "C4 Starburst Lemon",
     "brand": "C4",
     "date": "09/26/2024",
@@ -3030,7 +3050,7 @@
   {
     "id": "3ed8e48e-d09d-454f-a676-9339a31d19c6",
     "slug": "lucky-f-ck-bodacious-berry",
-    "rank": 233,
+    "rank": 234,
     "name": "Lucky F*ck Bodacious Berry",
     "brand": "Lucky F*ck",
     "date": "10/05/2024",
@@ -3043,7 +3063,7 @@
   {
     "id": "691d6f8c-21ef-4f48-a4fc-1e22ddff82e8",
     "slug": "g-fuel-mega-man-blue-bomber-slushee",
-    "rank": 234,
+    "rank": 235,
     "name": "G FUEL Mega Man Blue Bomber Slushee",
     "brand": "G FUEL",
     "date": "09/03/2025",
@@ -3056,7 +3076,7 @@
   {
     "id": "37a50da0-624e-485f-ac62-b5b5b6d9a7cd",
     "slug": "gorilla-mind-blue-raspberry",
-    "rank": 235,
+    "rank": 236,
     "name": "Gorilla Mind Blue Raspberry",
     "brand": "Gorilla Mind",
     "date": "07/24/2025",
@@ -3069,7 +3089,7 @@
   {
     "id": "bd47fd00-7251-4b81-ba08-7d13199a04c7",
     "slug": "mountain-dew-amp",
-    "rank": 236,
+    "rank": 237,
     "name": "Mountain Dew Amp",
     "brand": "Mountain Dew Amp",
     "date": "07/06/2024",
@@ -3082,7 +3102,7 @@
   {
     "id": "107fa7de-5571-43c6-8f22-4f40115c58af",
     "slug": "mountain-dew-kickstart-orange-citrus",
-    "rank": 237,
+    "rank": 238,
     "name": "Mountain Dew Kickstart Orange Citrus",
     "brand": "Mountain Dew Kickstart",
     "date": "07/17/2025",
@@ -3095,7 +3115,7 @@
   {
     "id": "05303a28-0cdd-4c52-8dd9-e2ce56bd1029",
     "slug": "bum-energy-champion-mentality",
-    "rank": 238,
+    "rank": 239,
     "name": "BUM Energy Champion Mentality",
     "brand": "BUM",
     "date": "10/29/2024",
@@ -3108,7 +3128,7 @@
   {
     "id": "220d1534-4f2c-482a-9615-4714385b2a8a",
     "slug": "red-bull-the-winter-edition-iced-vanilla-berry",
-    "rank": 239,
+    "rank": 240,
     "name": "Red Bull The Winter Edition: Iced Vanilla Berry",
     "brand": "Red Bull",
     "date": "11/02/2024",
@@ -3121,12 +3141,14 @@
   {
     "id": "14ae9a85-6c00-4b56-978b-bdf1e7d8d6ae",
     "slug": "alani-nu-watermelon-wave",
-    "rank": 240,
+    "rank": 241,
     "name": "Alani Nu Watermelon Wave",
     "brand": "Alani Nu",
     "date": "08/10/2024",
     "redo": false,
-    "notes": [],
+    "notes": [
+      "ctier"
+    ],
     "msl": "So this one has a sweet smell to it.  Almost like candy.  Clear color, a little hazy though.  Mystery to NF.<br><br>There is somewhat… of a bitter twinge to this one when it hits your tastebuds.  Which is not something I expected.  Sour.  It took NF 5 tries to guess what the flavor was, and his immediate reaction was saying “What the fuck?!”.  And I can see where he’s coming from.  Sour and bitter is not really the expectation when you are having something that’s Watermelon flavored.  I can’t really say I dislike this one at all, but this does nothing to make me feel like I’m taking a nice refreshing bite of a watermelon. It makes me wonder if this is more trying to replicate a sour candy that is watermelon flavored, than trying to replicate actual watermelon.  Sour patch?  Warheads?  I’m not really sure.  And if THAT is what this is going for, I think I can understand and enjoy it a lot more.  But if it’s trying to be WATERMELON… I dunno what they were thinking.  Based on the initial smell, I’m going to play devil’s advocate and am going to keep reviewing as if it was the former, and say that, hey, that flavor is definitely a bit there.  But again, refreshing is not really the term I would use.  It isn’t bad.  But just kinda like… ok that was fun to try.  Where’s the next one?  Would I have this again?  Probably not.  Was it bad enough that I didn’t finish it?  No.  Finished it pretty quick.  So it’s not in the gutter.  But it’s not going to be one of our HIGH ranking drinks.",
     "nf": "Glum day today, hopefully this doesn’t suck. That would be regrettable!<br><br>Sour, that’s what this seems like. Sour WHAT though…not sure.  I guess I can detect a hint of watermelon in there?? I thought this was gonna be pretty definitively watermelon tasting. It isn’t. It’s just mostly sour. Four sips in and it’s just mostly sour tasting without much else to note. I’m not retching or anything, just more…confused., I suppose. Weird!!! Can’t recommend this one.",
     "caffeine": 200
@@ -3134,14 +3156,12 @@
   {
     "id": "38527956-edc1-4e0f-b779-837dce2dea2b",
     "slug": "red-bull-the-coconut-edition-coconut-berry",
-    "rank": 241,
+    "rank": 242,
     "name": "Red Bull The Coconut Edition: Coconut Berry",
     "brand": "Red Bull",
     "date": "09/12/2024",
     "redo": false,
-    "notes": [
-      "ctier"
-    ],
+    "notes": [],
     "msl": "The smell is…I dunno dude.  My immediate thought is Sour Strips.  But this might be Witch’s Brew.  The drink is BRIGHT BLUE.  We’ll see. (it’s a mystery to me)<br><br>Oooh.  Uhhh.  Yeeeww…. I dunno.  I’m honestly both stunned to learn that this is THE COCONUT RED BULL and not at the same time.  In the few Red Bulls i’ve had, it has a dominant flavor that really overtakes what I am generally thinking.  But now that I know exactly what I’m drinking, I can kind of get the taste for it.  The Coconut taste is honestly not very noticeable on the way down for me in my first few sips, but after I put the drink down, and just let my mouth settle for a bit, I definitely get the feel of coconut in my mouth.  Sloshing it around my mouth for a bit, it’s honestly not so bad, and I feel like I’m enjoying it more and more with each sip.  Not knowing what this was, and seeing the color BLUE I was really thinking a sour or razz type flavor, and that fucked with me.<br><br>This is honestly kind of nice, and I am wondering if I am just getting used to the Red Bull flavor, because as we’ve reached out a little more, I feel like I’m enjoying the flavors a lot more.  This one isn’t perfect.  It probably doesn’t hit like, the top 50 or anything.  I actually do think this might be something I’d be willing to drink again though.  It’s surprising.<br><br>Thumbs in the middle leaning up?  That’s what I think I’m going with.",
     "nf": "This is a bright, light blue drink. Basically the same color as my beloved Gatorade Glacier Freeze. I don’t know if I expect anything like that flavor in this drink, though. Interesting smell.<br><br>Well that tastes…I guess like what it says on the can. I can definitely detect hints of coconut and blueberry as advertised. So a good job by Red Bull for nailing the flavor profile. Is it a good flavor profile? Ehhhhhhhhhhhhhhhhhhhhhhhh…not really. It’s got a sour kick that goes in the wrong direction and the sweetness seems to clash with it instead of creating an opposites attract sensation like you get in other sweet & sour combos. It’s almost like a piercing scream of a flavor, where you admire the craft and skill, but don’t really want anything to do with it. As with most Red Bulls, I’m not ready to powerwash my mouth, but I’m also not prepared to ever  book a return engagement. I can picture a market for this, but it ain’t me.",
     "caffeine": 80
@@ -3149,7 +3169,7 @@
   {
     "id": "7031d9c2-b7ef-42a5-9719-50c5f82c243e",
     "slug": "rockstar-pure-zero-fruit-punch",
-    "rank": 242,
+    "rank": 243,
     "name": "Rockstar PURE ZERO: Fruit Punch",
     "brand": "Rockstar",
     "date": "04/17/2024",
@@ -3158,19 +3178,6 @@
     "msl": "THE DRINK IS PINK. Smells like fruit punch.  TASTES like fruit punch - but SODA fruit punch.  Rooty, tooty, fizzy and fruity. I think this is very good - but I also think I’ve come to enjoy the “energy drink” flavor over the last month or so.  The flavor of fruit punch is not massive, and I feel maybe nothing may ever compare to the first drink we ever have in terms of insane flavor - but this isn’t bad.  Not sure I’d go out of my way for it again though.<br><br>Post notes edit: It is true.  I would say normal fruit punch IS better.  But does that just make this a “worse fruit punch???”  it’s an interesting question….  Also - the more I keep drinking it, the more I think it just isn’t as good as that initial first sip.",
     "nf": "The Hello Kitty girls are gonna love this. It’s pink and tastes like fruit punch with some energy drink bullshit and carbonation added to it. Not as good as just straight fruit punch. It’s very sweet but the energy drink stuff in the background just kinda makes me wish it were just regular fruit punch. When you take a sip, there’s an initial fruit punch flavor that makes you go “oh nice!” before the bitterness of the EDB appears. Wasted potential. I want some fruit punch now.",
     "caffeine": 160
-  },
-  {
-    "id": "15ccf44a-b4e7-47bc-88b3-4be4052d643d",
-    "slug": "c4-popsicle-grape",
-    "rank": 243,
-    "name": "C4 Popsicle Grape",
-    "brand": "C4",
-    "date": "04/01/2024",
-    "redo": false,
-    "notes": [],
-    "msl": "This got that real grape soda feel.  It’s not as intensely flavorful as the Starburst Cherry - but also nothing has been yet.  But I love me some grape.  It legit just tastes like what you think a Grape Soda would taste like.  It’s good stuff.",
-    "nf": "Good, not great. Definitely tasted like a melted grape popsicle, but almost feels like flat grape soda. Missing the sour-ish punch the better ones have.",
-    "caffeine": 200
   },
   {
     "id": "83c9c22d-9877-4d0b-ba52-0985e9675188",
