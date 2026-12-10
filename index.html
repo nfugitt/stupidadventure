@@ -1974,6 +1974,9 @@ function showReview(drinkOrRank, skipPush = false) {
       const previous = document.createElement('span');
       previous.className = 'review-entry-previous-rank';
       previous.textContent = '· Previously ranked #' + d.previousRank;
+      if(Number.isInteger(d.previousRankTotal) && d.previousRankTotal >= d.previousRank) {
+        previous.append(' out of ' + d.previousRankTotal);
+      }
       title.append(' ', previous);
     }
     content.appendChild(title);
@@ -2696,6 +2699,7 @@ function applyRankMoves(records, moves, savedRecords) {
     const savedRank = savedRanks.get(drink.id);
     if(movedIds.has(drink.id) && savedRank !== undefined && rank !== drink.rank && rank !== savedRank) {
       updated.previousRank = savedRank;
+      updated.previousRankTotal = savedRecords.length;
     }
     return updated;
   });
