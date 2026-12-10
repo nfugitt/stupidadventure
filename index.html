@@ -1700,8 +1700,14 @@ function getReviewSlug(d) {
   return d.slug;
 }
 
+const legacyReviewSlugs = new Map([
+  ['redcon1', 'redcon1-baja-bomb']
+]);
+
 function findDrinkBySlug(slug) {
-  return drinks.find(d => getReviewSlug(d) === slug);
+  const legacyTarget = legacyReviewSlugs.get(slug);
+  return drinks.find(d => getReviewSlug(d) === slug)
+    || (legacyTarget && drinks.find(d => getReviewSlug(d) === legacyTarget));
 }
 
 const reviewSearchAliases = Object.freeze({
@@ -2144,6 +2150,10 @@ function handleRouting() {
     const d = findDrinkBySlug(slug);
 
     if(d) {
+      const canonicalSlug = getReviewSlug(d);
+      if(slug !== canonicalSlug) {
+        history.replaceState(history.state, '', '#review/' + canonicalSlug);
+      }
       showReview(d, true);
       return;
     }
