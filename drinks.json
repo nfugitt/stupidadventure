@@ -2998,9 +2998,22 @@
     "caffeine": 200
   },
   {
+    "id": "7c0cbc6c-8357-4c75-98e9-3b04a3373e1a",
+    "slug": "flrt-strawberry-fling",
+    "rank": 230,
+    "name": "FLRT Strawberry Fling",
+    "brand": "FLRT",
+    "date": "12/15/2026",
+    "redo": false,
+    "notes": [],
+    "msl": "I saw all these flavors at Walgreens and just grabbed them. This was like 2 months ago I think?  We still haven’t had one somehow.  Anyway, STRAWBERRY FLING.  Of all flavor palettes this is probably the best one for us to first venture into the FLRT-VERSE. Cracking open a can and this smells WAYYY more citrus heavy than Strawberry heavy. That could just be MONSTER smell.  I will say, in the glass I get more of a strawberry smell at least. The drink is a very foggy pink. Can’t see through it.  Anyway, if this is just a recycled MONSTER flavor I will be disappointed. Let’s give it a go.<br><br>OK that was pretty flavorless.  Like, there’s a strawberry flavor here, but it didn’t hit real hard.  I can tell right away that this isn’t going for a strawberry candy.  It’s just trying to emulate the fruit itself.  And I guess it kinda does that, but it’s not a very JUICY version of the humble strawberry, which is unfortunate given this is supposed to be a juicy drink.  Whatever it’s using for the base might just be a less strong MONSTER base.  Idk.  I kind of prefer that.  But the actual PUNCH and FLAVOR of this strawberry is pretty nil.<br><br>Is this a bad drink?  I don’t really think so.  But this is STRAWBERRY.  This is a VERY POPULAR FLAVOR and if you can’t really hit on this, I don’t know if it bodes well for the other drinks.  It reminds me of Celsius.  Maybe a little better than Celsius.  I just don’t really have anything enthusiastic to say here, which is pretty unfortunate because I don’t hate it or anything.  It’s just… yeah.  Bland strawberry drink.  Small aftertaste, but nothing obscene.  Thumbs in the middle, I did finish.",
+    "nf": "Matt found a bunch of drinks under this “FLRT” brand at Walgreens and insisted he buy every flavor available. Alright, dude. This is apparently a venture from our frenemies at Monster Beverage Corporation, because I guess they wanted more female customers outside the alt and emo girls that drink white Monster. Celsius Envy, perhaps. The Smell Situation is weird. It smells sort of like a Monster in the can, but much more like pure strawberry once poured. Guess We’ll See™.<br><br>“Ahhh…augh…aw. What a shame.” My exact words after swallowing this thing. I’ll hold off on the bad for a second - let me get the brief good out of the way. There’s definitely strawberry flavoring in here, and it’s more of an authentic fruit flavor than a candy strawberry that you get in most energy drinks. So points for authenticity and zigging where everyone else zags. This concludes the good portion. In addition to the strawberry flavor, there’s a sensation that I can only call bitterish tartness. It’s not super bitter, where I feel like I’m drinking liquid coal, and it’s not super sour as if I just had an Extreme Sour Warhead. But it grabs a little of the negative qualities of each and fuses them together to create a crappy, disappointing flavor that overwhelms the otherwise good strawberry flavoring. To Monster’s…credit, I suppose, this is not just Monster Ultra Strawberry or what have you in a can for girls. It’s a mediocre drink on its own unique merits. Swipe left on this one.",
+    "caffeine": 200
+  },
+  {
     "id": "d1b5bf09-0e0d-4700-a144-583c2acbc820",
     "slug": "monster-energy-juice-pacific-punch",
-    "rank": 230,
+    "rank": 231,
     "name": "Monster Energy JUICE Pacific Punch",
     "brand": "Monster",
     "date": "04/30/2024",
@@ -3013,7 +3026,7 @@
   {
     "id": "88d08fb4-5531-4d92-86e3-7510f3a46372",
     "slug": "bloom-sparkling-energy-cherry-lime",
-    "rank": 231,
+    "rank": 232,
     "name": "Bloom Sparkling Energy Cherry Lime",
     "brand": "Bloom",
     "date": "11/24/2024",
@@ -3026,7 +3039,7 @@
   {
     "id": "510bf1c8-7e61-4a95-aac5-1cbec4a5c3c4",
     "slug": "bang-energy-black-cherry-vanilla",
-    "rank": 232,
+    "rank": 233,
     "name": "bang Energy Black Cherry Vanilla",
     "brand": "bang",
     "date": "07/04/2024",
@@ -3039,7 +3052,7 @@
   {
     "id": "61c9cb59-8d2f-4f12-b90b-677e0104256f",
     "slug": "ghost-energy-edc-electric-limeade",
-    "rank": 233,
+    "rank": 234,
     "name": "GHOST Energy EDC Electric Limeade",
     "brand": "GHOST",
     "date": "06/27/2024",
@@ -3052,7 +3065,7 @@
   {
     "id": "64e63d01-9468-47e2-a996-0e4a09974b71",
     "slug": "c4-starburst-lemon",
-    "rank": 234,
+    "rank": 235,
     "name": "C4 Starburst Lemon",
     "brand": "C4",
     "date": "09/26/2024",
@@ -3065,7 +3078,7 @@
   {
     "id": "3ed8e48e-d09d-454f-a676-9339a31d19c6",
     "slug": "lucky-f-ck-bodacious-berry",
-    "rank": 235,
+    "rank": 236,
     "name": "Lucky F*ck Bodacious Berry",
     "brand": "Lucky F*ck",
     "date": "10/05/2024",
@@ -3078,7 +3091,7 @@
   {
     "id": "691d6f8c-21ef-4f48-a4fc-1e22ddff82e8",
     "slug": "g-fuel-mega-man-blue-bomber-slushee",
-    "rank": 236,
+    "rank": 237,
     "name": "G FUEL Mega Man Blue Bomber Slushee",
     "brand": "G FUEL",
     "date": "09/03/2025",
@@ -3091,7 +3104,7 @@
   {
     "id": "37a50da0-624e-485f-ac62-b5b5b6d9a7cd",
     "slug": "gorilla-mind-blue-raspberry",
-    "rank": 237,
+    "rank": 238,
     "name": "Gorilla Mind Blue Raspberry",
     "brand": "Gorilla Mind",
     "date": "07/24/2025",
@@ -3104,7 +3117,7 @@
   {
     "id": "bd47fd00-7251-4b81-ba08-7d13199a04c7",
     "slug": "mountain-dew-amp",
-    "rank": 238,
+    "rank": 239,
     "name": "Mountain Dew Amp",
     "brand": "Mountain Dew Amp",
     "date": "07/06/2024",
@@ -3117,7 +3130,7 @@
   {
     "id": "107fa7de-5571-43c6-8f22-4f40115c58af",
     "slug": "mountain-dew-kickstart-orange-citrus",
-    "rank": 239,
+    "rank": 240,
     "name": "Mountain Dew Kickstart Orange Citrus",
     "brand": "Mountain Dew Kickstart",
     "date": "07/17/2025",
@@ -3130,7 +3143,7 @@
   {
     "id": "05303a28-0cdd-4c52-8dd9-e2ce56bd1029",
     "slug": "bum-energy-champion-mentality",
-    "rank": 240,
+    "rank": 241,
     "name": "BUM Energy Champion Mentality",
     "brand": "BUM",
     "date": "10/29/2024",
@@ -3143,7 +3156,7 @@
   {
     "id": "220d1534-4f2c-482a-9615-4714385b2a8a",
     "slug": "red-bull-the-winter-edition-iced-vanilla-berry",
-    "rank": 241,
+    "rank": 242,
     "name": "Red Bull The Winter Edition: Iced Vanilla Berry",
     "brand": "Red Bull",
     "date": "11/02/2024",
@@ -3156,7 +3169,7 @@
   {
     "id": "14ae9a85-6c00-4b56-978b-bdf1e7d8d6ae",
     "slug": "alani-nu-watermelon-wave",
-    "rank": 242,
+    "rank": 243,
     "name": "Alani Nu Watermelon Wave",
     "brand": "Alani Nu",
     "date": "08/10/2024",
@@ -3171,7 +3184,7 @@
   {
     "id": "38527956-edc1-4e0f-b779-837dce2dea2b",
     "slug": "red-bull-the-coconut-edition-coconut-berry",
-    "rank": 243,
+    "rank": 244,
     "name": "Red Bull The Coconut Edition: Coconut Berry",
     "brand": "Red Bull",
     "date": "09/12/2024",
@@ -3184,7 +3197,7 @@
   {
     "id": "7031d9c2-b7ef-42a5-9719-50c5f82c243e",
     "slug": "rockstar-pure-zero-fruit-punch",
-    "rank": 244,
+    "rank": 245,
     "name": "Rockstar PURE ZERO: Fruit Punch",
     "brand": "Rockstar",
     "date": "04/17/2024",
@@ -3197,7 +3210,7 @@
   {
     "id": "83c9c22d-9877-4d0b-ba52-0985e9675188",
     "slug": "red-bull-the-red-edition-watermelon",
-    "rank": 245,
+    "rank": 246,
     "name": "Red Bull The Red Edition: Watermelon",
     "brand": "Red Bull",
     "date": "08/20/2024",
@@ -3210,7 +3223,7 @@
   {
     "id": "75c5a2a3-94a9-4a90-80c9-f03b04db7f3a",
     "slug": "beaver-buzz-energy-citrus",
-    "rank": 246,
+    "rank": 247,
     "name": "Beaver Buzz Energy Citrus",
     "brand": "Beaver Buzz",
     "date": "06/26/2025",
@@ -3223,7 +3236,7 @@
   {
     "id": "6bd60730-acc1-4db7-9748-02c267c6dbff",
     "slug": "beaver-buzz-energy-original",
-    "rank": 247,
+    "rank": 248,
     "name": "Beaver Buzz Energy Original",
     "brand": "Beaver Buzz",
     "date": "06/21/2025",
@@ -3236,7 +3249,7 @@
   {
     "id": "f840b91f-b43e-43ab-913f-4eaacafb5d6e",
     "slug": "bang-energy-sour-heads",
-    "rank": 248,
+    "rank": 249,
     "name": "bang Energy Sour Heads",
     "brand": "bang",
     "date": "08/31/2024",
@@ -3249,7 +3262,7 @@
   {
     "id": "93a2ecee-5912-43bf-af05-55dde091ee7c",
     "slug": "lucky-f-ck-orange-drizzle",
-    "rank": 249,
+    "rank": 250,
     "name": "Lucky F*ck Orange Drizzle",
     "brand": "Lucky F*ck",
     "date": "09/27/2024",
@@ -3262,7 +3275,7 @@
   {
     "id": "731eea5d-9793-4304-a997-861706ed5a38",
     "slug": "bucked-up-blood-razz",
-    "rank": 250,
+    "rank": 251,
     "name": "BUCKED UP Blood Razz",
     "brand": "BUCKED UP",
     "date": "11/07/2024",
@@ -3275,7 +3288,7 @@
   {
     "id": "44049ca8-08ef-4c2d-82f6-4e60e867572b",
     "slug": "red-bull-the-summer-edition-curuba-elderflower",
-    "rank": 251,
+    "rank": 252,
     "name": "Red Bull The Summer Edition: Curuba Elderflower",
     "brand": "Red Bull",
     "date": "06/12/2025",
@@ -3288,7 +3301,7 @@
   {
     "id": "a2ab66e5-e109-4869-830c-4ca87bedcd19",
     "slug": "redcon1-baja-bomb",
-    "rank": 252,
+    "rank": 253,
     "name": "REDCON1 Baja Bomb",
     "brand": "REDCON1",
     "date": "12/10/2026",
@@ -3301,7 +3314,7 @@
   {
     "id": "1d75e3b6-0331-4b56-8156-a9585787473f",
     "slug": "gorilla-mind-tiger-s-blood",
-    "rank": 253,
+    "rank": 254,
     "name": "Gorilla Mind Tiger's Blood",
     "brand": "Gorilla Mind",
     "date": "07/27/2024",
@@ -3314,7 +3327,7 @@
   {
     "id": "47dc2aa3-a563-4eba-9c07-64fbc4066e9b",
     "slug": "ryse-fuel-tiger-s-blood",
-    "rank": 254,
+    "rank": 255,
     "name": "RYSE Fuel Tiger's Blood",
     "brand": "RYSE",
     "date": "08/09/2024",
@@ -3327,7 +3340,7 @@
   {
     "id": "f674b6a1-982c-460b-b4b2-d6bceb090972",
     "slug": "goat-fuel-black-cherry-ginger-ale",
-    "rank": 255,
+    "rank": 256,
     "name": "GOAT Fuel Black Cherry Ginger Ale",
     "brand": "GOAT Fuel",
     "date": "11/05/2024",
@@ -3340,7 +3353,7 @@
   {
     "id": "339f99f0-de2d-44e2-8286-958d053c9bd0",
     "slug": "gorilla-mind-tropic-storm",
-    "rank": 256,
+    "rank": 257,
     "name": "Gorilla Mind Tropic Storm",
     "brand": "Gorilla Mind",
     "date": "07/11/2024",
@@ -3353,7 +3366,7 @@
   {
     "id": "5c7eeb81-1952-4bb5-8950-8ba9038a0c29",
     "slug": "celsius-sparkling-peach-vibe",
-    "rank": 257,
+    "rank": 258,
     "name": "Celsius Sparkling Peach Vibe",
     "brand": "Celsius",
     "date": "06/24/2024",
@@ -3366,7 +3379,7 @@
   {
     "id": "a5d66152-3fbd-41eb-a6a2-8117a2d44726",
     "slug": "c4-creamsicle",
-    "rank": 258,
+    "rank": 259,
     "name": "C4 Creamsicle",
     "brand": "C4",
     "date": "05/14/2024",
@@ -3379,7 +3392,7 @@
   {
     "id": "b71e0daa-0ef2-4241-99fe-13b39e90c064",
     "slug": "red-bull-the-blue-edition-blueberry",
-    "rank": 259,
+    "rank": 260,
     "name": "Red Bull The Blue Edition: Blueberry",
     "brand": "Red Bull",
     "date": "08/04/2024",
@@ -3392,7 +3405,7 @@
   {
     "id": "83a8e734-2170-4314-bf0c-6b06bc02ca5f",
     "slug": "red-bull-sugarfree",
-    "rank": 260,
+    "rank": 261,
     "name": "Red Bull Sugarfree",
     "brand": "Red Bull",
     "date": "06/07/2025",
@@ -3405,7 +3418,7 @@
   {
     "id": "50635b22-aa7e-4304-8c7f-4dc678bee4b1",
     "slug": "red-bull",
-    "rank": 261,
+    "rank": 262,
     "name": "Red Bull",
     "brand": "Red Bull",
     "date": "08/01/2024",
@@ -3418,7 +3431,7 @@
   {
     "id": "354dd6e3-b910-4ca6-824b-5ae6362c3512",
     "slug": "alani-nu-hawaiian-shaved-ice",
-    "rank": 262,
+    "rank": 263,
     "name": "Alani Nu Hawaiian Shaved Ice",
     "brand": "Alani Nu",
     "date": "07/28/2024",
@@ -3431,7 +3444,7 @@
   {
     "id": "c9d8ebc3-c9d8-4c6f-b006-c50fa0589969",
     "slug": "huel-energy-pineapple-and-mango",
-    "rank": 263,
+    "rank": 264,
     "name": "Huel Energy+ Pineapple & Mango",
     "brand": "Huel",
     "date": "01/29/2025",
@@ -3444,7 +3457,7 @@
   {
     "id": "023c8e09-90ec-4e9f-9a4c-c5cfe7dba704",
     "slug": "red-bull-the-amber-edition-strawberry-apricot",
-    "rank": 264,
+    "rank": 265,
     "name": "Red Bull The Amber Edition: Strawberry Apricot",
     "brand": "Red Bull",
     "date": "07/31/2025",
@@ -3457,7 +3470,7 @@
   {
     "id": "5967cfa9-95a3-402b-9bba-f9803b24f8e9",
     "slug": "jolt-cola",
-    "rank": 265,
+    "rank": 266,
     "name": "REDCON1 JOLT Cola",
     "brand": "REDCON1",
     "date": "06/19/2025",
@@ -3470,7 +3483,7 @@
   {
     "id": "20a82eb9-e257-4862-bd66-9839dd506dbb",
     "slug": "bum-energy-cola",
-    "rank": 266,
+    "rank": 267,
     "name": "Bum Energy Cola",
     "brand": "BUM",
     "date": "06/19/2026",
@@ -3483,7 +3496,7 @@
   {
     "id": "458c2c4a-4c78-4f18-9382-d1385aa97f69",
     "slug": "oxyshred-ultra-energy-guava-paradise",
-    "rank": 267,
+    "rank": 268,
     "name": "OxyShred Ultra Energy Guava Paradise",
     "brand": "OxyShred",
     "date": "09/15/2024",
@@ -3496,7 +3509,7 @@
   {
     "id": "90e3d803-caad-4636-b66c-7ddd1af92fbb",
     "slug": "nos-energy-original",
-    "rank": 268,
+    "rank": 269,
     "name": "NOS Energy Original",
     "brand": "NOS",
     "date": "08/19/2024",
@@ -3509,7 +3522,7 @@
   {
     "id": "856953ac-6445-4df3-b6fc-1d35b1feb907",
     "slug": "ghost-energy-citrus",
-    "rank": 269,
+    "rank": 270,
     "name": "GHOST Energy Citrus",
     "brand": "GHOST",
     "date": "07/26/2024",
@@ -3522,7 +3535,7 @@
   {
     "id": "1361b8d7-80a5-49c1-952c-452599b29826",
     "slug": "gorilla-mind-lucky-lemon",
-    "rank": 270,
+    "rank": 271,
     "name": "Gorilla Mind Lucky Lemon",
     "brand": "Gorilla Mind",
     "date": "07/10/2024",
@@ -3535,7 +3548,7 @@
   {
     "id": "fa22cd71-b40c-46fb-83de-46e39aebd024",
     "slug": "rockstar-recovery-berryade",
-    "rank": 271,
+    "rank": 272,
     "name": "Rockstar RECOVERY Berryade",
     "brand": "Rockstar",
     "date": "07/28/2025",
@@ -3548,7 +3561,7 @@
   {
     "id": "73fb3025-38d9-448c-94f2-e07930d1af7d",
     "slug": "ryse-fuel-country-time-lemonade",
-    "rank": 272,
+    "rank": 273,
     "name": "RYSE Fuel Country Time Lemonade",
     "brand": "RYSE",
     "date": "09/05/2024",
@@ -3561,7 +3574,7 @@
   {
     "id": "1ef2b1e2-1976-40ec-b738-99681fab8e89",
     "slug": "bang-energy-birthday-cake-bash",
-    "rank": 273,
+    "rank": 274,
     "name": "bang Energy Birthday Cake Bash",
     "brand": "bang",
     "date": "08/28/2024",
@@ -3574,7 +3587,7 @@
   {
     "id": "cfdc3640-1772-4f8a-b296-75b49b946726",
     "slug": "c4-orange-slice",
-    "rank": 274,
+    "rank": 275,
     "name": "C4 Orange Slice",
     "brand": "C4",
     "date": "04/23/2024",
@@ -3587,7 +3600,7 @@
   {
     "id": "40499afd-8926-47e2-b275-6bf607b9edd8",
     "slug": "c4-popsicle-hawaiian-pineapple",
-    "rank": 275,
+    "rank": 276,
     "name": "C4 Popsicle Hawaiian Pineapple",
     "brand": "C4",
     "date": "04/19/2024",
@@ -3600,7 +3613,7 @@
   {
     "id": "b215bafd-733d-4744-8a8f-b064ee0ff698",
     "slug": "gorilla-mind-candy-apple",
-    "rank": 276,
+    "rank": 277,
     "name": "Gorilla Mind Candy Apple",
     "brand": "Gorilla Mind",
     "date": "11/05/2026",
@@ -3613,7 +3626,7 @@
   {
     "id": "25e91055-d452-4c9d-8a41-50241ffa73f3",
     "slug": "ghost-energy-warheads-sour-green-apple",
-    "rank": 277,
+    "rank": 278,
     "name": "GHOST Energy Warheads Sour Green Apple",
     "brand": "GHOST",
     "date": "07/25/2024",
@@ -3626,7 +3639,7 @@
   {
     "id": "a8445570-ae5b-43aa-8923-67e5946b7303",
     "slug": "bucked-up-blue-raz",
-    "rank": 278,
+    "rank": 279,
     "name": "BUCKED UP Blue Raz",
     "brand": "BUCKED UP",
     "date": "08/13/2024",
@@ -3639,7 +3652,7 @@
   {
     "id": "0b403478-8340-4680-98be-2282e8aa727d",
     "slug": "celsius-sparkling-tropical-vibe",
-    "rank": 279,
+    "rank": 280,
     "name": "Celsius Sparkling Tropical Vibe",
     "brand": "Celsius",
     "date": "07/02/2024",
@@ -3652,7 +3665,7 @@
   {
     "id": "a11f6d5c-1fd2-4e7d-9547-1befd6a5dd35",
     "slug": "monster-energy-juice-strawberry-lemonade",
-    "rank": 280,
+    "rank": 281,
     "name": "Monster Energy JUICE Strawberry Lemonade",
     "brand": "Monster",
     "date": "10/30/2026",
@@ -3665,7 +3678,7 @@
   {
     "id": "9509cef1-7b4e-4edf-a1ac-d41e537d472b",
     "slug": "ghost-energy-tropical-mango",
-    "rank": 281,
+    "rank": 282,
     "name": "GHOST Energy Tropical Mango",
     "brand": "GHOST",
     "date": "07/05/2024",
@@ -3678,7 +3691,7 @@
   {
     "id": "948dc480-d7ca-467f-b9f4-2ccba13aca90",
     "slug": "mountain-dew-kickstart-strawberry-start-up",
-    "rank": 282,
+    "rank": 283,
     "name": "Mountain Dew Kickstart Strawberry Start-Up",
     "brand": "Mountain Dew Kickstart",
     "date": "07/09/2024",
@@ -3691,7 +3704,7 @@
   {
     "id": "1a8f39a8-2567-4057-ba48-aaf5e6066180",
     "slug": "c4-arctic-snow-cone",
-    "rank": 283,
+    "rank": 284,
     "name": "C4 Arctic Snow Cone",
     "brand": "C4",
     "date": "04/10/2024",
@@ -3704,7 +3717,7 @@
   {
     "id": "63520099-c22f-40c4-a221-1b9aa6df3a37",
     "slug": "celsius-sparkling-cherry-cola",
-    "rank": 284,
+    "rank": 285,
     "name": "Celsius Sparkling Cherry Cola",
     "brand": "Celsius",
     "date": "11/20/2024",
@@ -3719,7 +3732,7 @@
   {
     "id": "7a7e7e91-7b9d-4963-8a30-9b7fc12b43e3",
     "slug": "celsius-sparkling-cola",
-    "rank": 285,
+    "rank": 286,
     "name": "Celsius Sparkling Cola",
     "brand": "Celsius",
     "date": "10/07/2024",
@@ -3732,7 +3745,7 @@
   {
     "id": "7e5de345-e282-43ff-884e-689280dd69e6",
     "slug": "beaver-buzz-energy-dr-buzz",
-    "rank": 286,
+    "rank": 287,
     "name": "Beaver Buzz Energy Dr. Buzz",
     "brand": "Beaver Buzz",
     "date": "06/25/2025",
@@ -3745,7 +3758,7 @@
   {
     "id": "f8b8741c-93aa-4777-89e0-4f5610eae31a",
     "slug": "oxyshred-ultra-energy-cali-cola",
-    "rank": 287,
+    "rank": 288,
     "name": "OxyShred Ultra Energy Cali Cola",
     "brand": "OxyShred",
     "date": "09/20/2024",
@@ -3758,7 +3771,7 @@
   {
     "id": "46ffa66b-7b68-4c05-92d5-be619ba401f9",
     "slug": "red-bull-the-yellow-edition-tropical",
-    "rank": 288,
+    "rank": 289,
     "name": "Red Bull The Yellow Edition: Tropical",
     "brand": "Red Bull",
     "date": "09/17/2024",
@@ -3771,7 +3784,7 @@
   {
     "id": "0e369af1-d810-41b4-ad58-4b1e810fed39",
     "slug": "g-fuel-power-pellet",
-    "rank": 289,
+    "rank": 290,
     "name": "G Fuel Power Pellet",
     "brand": "G FUEL",
     "date": "07/17/2024",
@@ -3784,7 +3797,7 @@
   {
     "id": "5e8ecc9a-207b-4299-aad7-555a017b6d26",
     "slug": "bum-energy-dr-bum",
-    "rank": 290,
+    "rank": 291,
     "name": "BUM Energy Dr. Bum",
     "brand": "BUM",
     "date": "07/06/2026",
@@ -3797,7 +3810,7 @@
   {
     "id": "6a82a167-8b95-4b38-9f8b-c09f6d69f586",
     "slug": "oxyshred-ultra-energy-cotton-candy",
-    "rank": 291,
+    "rank": 292,
     "name": "Oxyshred Ultra Energy Cotton Candy",
     "brand": "OxyShred",
     "date": "06/28/2025",
@@ -3810,7 +3823,7 @@
   {
     "id": "803ff71c-e3a0-49de-9e5c-77054095550c",
     "slug": "huel-energy-watermelon",
-    "rank": 292,
+    "rank": 293,
     "name": "Huel Energy+ Watermelon",
     "brand": "Huel",
     "date": "01/11/2025",
@@ -3823,7 +3836,7 @@
   {
     "id": "1304b30d-6674-48ac-832a-dca1f8af9350",
     "slug": "noob-energy-sweet-tooth",
-    "rank": 293,
+    "rank": 294,
     "name": "NOOB Energy Sweet Tooth",
     "brand": "NOOB",
     "date": "11/14/2024",
@@ -3836,7 +3849,7 @@
   {
     "id": "b4d96dd6-8bc6-4782-8093-402c73c05531",
     "slug": "monster-energy-ultra-violet",
-    "rank": 294,
+    "rank": 295,
     "name": "Monster Energy ULTRA Violet",
     "brand": "Monster",
     "date": "08/27/2024",
@@ -3849,7 +3862,7 @@
   {
     "id": "3a5ec32f-05a9-47ce-b56f-e7f14cd445f8",
     "slug": "gorilla-mind-sour-watermelon-candy",
-    "rank": 295,
+    "rank": 296,
     "name": "Gorilla Mind Sour Watermelon Candy",
     "brand": "Gorilla Mind",
     "date": "07/16/2024",
@@ -3862,7 +3875,7 @@
   {
     "id": "7b529c15-4d03-485f-afa9-4a9b65793c32",
     "slug": "alani-nu-breezeberry",
-    "rank": 296,
+    "rank": 297,
     "name": "Alani Nu Breezeberry",
     "brand": "Alani Nu",
     "date": "06/20/2024",
@@ -3875,7 +3888,7 @@
   {
     "id": "647163d3-8938-44c0-a862-72da04e466eb",
     "slug": "monster-energy-juice-aussie-style-lemonade",
-    "rank": 297,
+    "rank": 298,
     "name": "Monster Energy JUICE Aussie Style Lemonade",
     "brand": "Monster",
     "date": "06/05/2024",
@@ -3888,7 +3901,7 @@
   {
     "id": "3ab8cf61-8dba-4a5f-ac4d-f689060f619e",
     "slug": "huel-energy-blue-raspberry",
-    "rank": 298,
+    "rank": 299,
     "name": "Huel Energy+ Blue Raspberry",
     "brand": "Huel",
     "date": "12/28/2024",
@@ -3901,7 +3914,7 @@
   {
     "id": "b349a9f4-dd29-439d-b90c-25ba8a522133",
     "slug": "noob-energy-citrus-burst",
-    "rank": 299,
+    "rank": 300,
     "name": "NOOB Energy Citrus Burst",
     "brand": "NOOB",
     "date": "11/13/2024",
@@ -3914,7 +3927,7 @@
   {
     "id": "59fa6f61-1fa9-4976-b96b-75e51eecbbda",
     "slug": "eboost-super-fuel-sparkling-strawberry-lemonade",
-    "rank": 300,
+    "rank": 301,
     "name": "EBOOST SUPER FUEL Sparkling Strawberry Lemonade",
     "brand": "EBOOST",
     "date": "12/15/2024",
@@ -3927,7 +3940,7 @@
   {
     "id": "60f7ff73-7ae6-4ab1-bf16-5dce8cf050d1",
     "slug": "oxyshred-ultra-energy-frosty-big-apple",
-    "rank": 301,
+    "rank": 302,
     "name": "OxyShred Ultra Energy Frosty Big Apple",
     "brand": "OxyShred",
     "date": "05/14/2024",
@@ -3940,7 +3953,7 @@
   {
     "id": "89de0a69-5906-4f66-8e26-a52020837441",
     "slug": "oxyshred-ultra-energy-proton-plasma",
-    "rank": 302,
+    "rank": 303,
     "name": "OxyShred Ultra Energy Proton Plasma",
     "brand": "OxyShred",
     "date": "04/16/2024",
@@ -3953,7 +3966,7 @@
   {
     "id": "432e267a-15b4-411c-968e-b147c0061189",
     "slug": "c4-all-hopped-up",
-    "rank": 303,
+    "rank": 304,
     "name": "C4 All Hopped Up",
     "brand": "C4",
     "date": "12/04/2026",
@@ -3966,7 +3979,7 @@
   {
     "id": "aa7e6bae-20d3-40b1-83ec-2c484896ed06",
     "slug": "eboost-super-fuel-sparkling-blue-raspberry",
-    "rank": 304,
+    "rank": 305,
     "name": "EBOOST SUPER FUEL Sparkling Blue Raspberry",
     "brand": "EBOOST",
     "date": "12/22/2024",
